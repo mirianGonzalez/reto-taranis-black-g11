@@ -1,0 +1,16 @@
+# Dependencias y build
+/node_modules
+/.next/
+/out/
+/build
+
+# Variables de entorno locales (NUNCA subir API keys a GitHub)
+.env
+.env*.local
+
+# Archivos del sistema y logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+next-env.d.ts
